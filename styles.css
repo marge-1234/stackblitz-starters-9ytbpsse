@@ -1,0 +1,30 @@
+/* External-CSS */
+
+/* 
+CSS Selector
+CSS Declaration
+CSS Rule
+  property:value;
+ */
+
+header {
+  color: green;
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+}
+nav {
+  background-color: yellow;
+  color:yellow;
+  
+  display: flex;
+align-items: center;
+gap: 20px;
+}
+
+
+
+
+.navlink{
+color: orange;
+}
